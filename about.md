@@ -10,22 +10,28 @@ class MyInfo():
         self.prefered = "Luke"
     
     def contact(self):
-        self.phone = "647-870-8349"
+        self.phone = "Do not call me please, I do not answer unknown call"
         self.email = "weisiyi2_at_gmail.com"
+    
+    def status(self):
+        self.status = "GAP Year"
 ```
 ## Current Position
-New grad from UofT (Looking for JOB)
+Data Scientist Intern @ Bayer (Looking for Full Time JOB)
 
 ## Work Experience
-* QA and WEB developer Intern @ Rakuten Kobo
+* Contract Software Developer @ UofT Acturial Science Department
 * Data Science Intern @ mlr3 (GSoC)
+* Software Developer Intern (Test) @ Rakuten Kobo
 
 ## Education
 * Master of Science in Statistics
-* Bachelor of Sience in Statistics and Computer Science
+    * University of Toronto, Graduate at 2021 November
+* Bachelor of Science in Statistics and Computer Science
+    * University of Toronto Scarbrough, Graduate at 2020 May
 
 ## Interests
-Data Science, Statistics, Machine Learning and Computer Science
+Data Science, Statistics, Machine Learning and Programming
 
 ## Other Interests
 Reading and Travelling
