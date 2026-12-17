@@ -1,9 +1,7 @@
-<footer>
-  <a href="https://creativecommons.org/licenses/by-nc/3.0/deed.en_US">
-    <span>
-        <b>{{ site.owner}}</b>
-    </span>
-    {% capture currentyear %}{{ 'now' | date: "%Y" }}{% endcapture %}
-    <span>© {{ currentyear }}</span>
-  </a>
+<footer class="site-footer">
+  <span>© {{ 'now' | date: "%Y" }} {{ site.title }}</span>
+  <span class="footer-links">
+    <a href="https://github.com/{{ site.github_username }}">GitHub</a>
+    <a href="mailto:{{ site.author.email }}">Email</a>
+  </span>
 </footer>

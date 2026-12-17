@@ -1,0 +1,20 @@
+<section class="post-list">
+  {% assign by_year = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+  {% for year in by_year %}
+  <div class="year-group">
+    <h2 class="year">{{ year.name }}</h2>
+    <ul>
+      {% for post in year.items %}
+      <li>
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%m-%d" }}</time>
+        {% if post.external_url %}
+        <a href="{{ post.external_url }}">{{ post.title }} <span class="ext" aria-label="external link">↗</span></a>
+        {% else %}
+        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endfor %}
+</section>

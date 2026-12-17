@@ -3,37 +3,23 @@ layout: page
 title: About
 ---
 
-```python
-class MyInfo():
-    def __init__(self):
-        self.name = "Siyi Wei"
-        self.prefered = "Luke"
-    
-    def contact(self):
-        self.phone = "Do not call me please, I do not answer unknown call"
-        self.email = "weisiyi2_at_gmail.com"
-    
-    def status(self):
-        self.status = "GAP Year"
-```
-## Current Position
-Data Scientist Intern @ Bayer (Looking for Full Time JOB)
+I'm Siyi Wei (I also go by Luke), a machine learning engineer based in Toronto.
 
-## Work Experience
-* Contract Software Developer @ UofT Acturial Science Department
-* Data Science Intern @ mlr3 (GSoC)
-* Software Developer Intern (Test) @ Rakuten Kobo
+I write here about machine learning, statistics, and the systems around them, plus the occasional side project.
 
 ## Education
-* Master of Science in Statistics
-    * University of Toronto, Graduate at 2021 November
-* Bachelor of Science in Statistics and Computer Science
-    * University of Toronto Scarbrough, Graduate at 2020 May
 
-## Interests
-Data Science, Statistics, Machine Learning and Programming
+- **M.Sc. in Statistics**, University of Toronto (2021)
+- **B.Sc. in Statistics and Computer Science**, University of Toronto Scarborough (2020)
 
-## Other Interests
-Reading and Travelling
+## Earlier work
 
-![mi-amigo](https://github.com/superp0tat0/superp0tat0.github.io/raw/master/files_posts/amigo.png)
+- Data Scientist Intern, Bayer
+- Contract Software Developer, University of Toronto, Actuarial Science
+- Data Science Intern, mlr3 (Google Summer of Code)
+- Software Developer Intern (Test), Rakuten Kobo
+
+## Contact
+
+- GitHub: [superp0tat0](https://github.com/superp0tat0)
+- Email: weisiyi2 at gmail.com
