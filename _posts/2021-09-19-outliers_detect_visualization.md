@@ -1,6 +1,6 @@
 ---
 title: Outliers Detect Dashboard
-published: true
+published: false
 external_url: https://superp0tat0.shinyapps.io/shopify_shiny/
 ---
 

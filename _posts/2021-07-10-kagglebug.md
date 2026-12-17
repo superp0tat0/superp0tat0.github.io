@@ -1,6 +1,6 @@
 ---
 title: Cannot download all the data through kaggle API
-published: true
+published: false
 tag:
  - Kaggle
  - API
