@@ -2,7 +2,6 @@
   <a class="site-name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
   <nav>
     <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="current"{% endif %}>Posts</a>
-    <a href="{{ '/about' | relative_url }}"{% if page.url contains '/about' %} class="current"{% endif %}>About</a>
     <a href="{{ '/atom.xml' | relative_url }}">RSS</a>
   </nav>
 </header>

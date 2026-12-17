@@ -61,6 +61,8 @@ main { flex: 1; display: flex; flex-direction: column; gap: 56px; min-width: 0; 
     letter-spacing: -0.015em;
   }
   p { margin: 0; color: #444444; }
+  .gh { font-family: $mono; font-size: 15px; color: $muted; display: inline-block; padding: 10px 0; }
+  .gh:hover { color: $link; }
 }
 
 /* Post list */
