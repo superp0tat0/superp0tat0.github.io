@@ -7,9 +7,9 @@ sitemap: false
 noindex: true
 ---
 
-Because of company confidentiality, this post does not go into the specific design or any technical details. It is about something more general: how a small team approaches a business problem of its own, what problems we ran into, and which ones we were able to solve.
+I started at Reddit on the display ads ranking team, working on PCTR. As I got to know the team's work, and with my own side interest in agents, I started to notice parts of our workflow that could be improved, so I began building a team agent. At first I only meant to write a few skills to take over the repetitive steps, but over time it grew into a more complete team agent that fits what the team needs.
 
-As I got to know the team's work, and because I am interested in agents, I started to notice parts of our workflow that could be improved. The team agent I am writing about grew out of that. What follows is what I saw and how I approached each piece.
+In this blog I want to talk about how a small team can approach a business problem on its own: the problems we ran into, and the ones we were able to solve. Because of an NDA, I won't go into the specific design or the technical details of how the agent is built.
 
 ## Why I built a team agent
 
